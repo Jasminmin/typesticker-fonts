@@ -36,6 +36,7 @@ TypeSticker iOS App 的「按需下載」字體。App 只在使用者於字體�
 | 一粟畫沙（粗） | `v1.3.0` | `YisuHuasha-Bold.otf` | `YisuHuasha-Bold` | 19319652 | `507f2f4443ffb05e946f74483a6cea4410b7c4129e7f59b766a7260081e25046` | [zjlgdx/yisu-fonts](https://github.com/zjlgdx/yisu-fonts) v1.070 | [OFL](LICENSES/Yisu-OFL.txt) |
 | 一粟漏痕 | `v1.3.0` | `YisuLouhen-Regular.otf` | `YisuLouhen-Regular` | 17854468 | `51f85e2ec9b065978df4464489a42c5b09892dcbcfd12a0951a71cd31cf755c9` | [zjlgdx/yisu-fonts](https://github.com/zjlgdx/yisu-fonts) v1.070 | [OFL](LICENSES/Yisu-OFL.txt) |
 | 一粟漏痕（粗） | `v1.3.0` | `YisuLouhen-Bold.otf` | `YisuLouhen-Bold` | 17142604 | `a8500a4bb9565a714a4721597c4c2d28ac9fa5a79bd75d44078700100db3b9d5` | [zjlgdx/yisu-fonts](https://github.com/zjlgdx/yisu-fonts) v1.070 | [OFL](LICENSES/Yisu-OFL.txt) |
+| 志莽行書 | `v1.4.0` | `ZhiMangXing-Regular.ttf` | `ZhiMangXing-Regular` | 4063532 | `644e0cae9b40f0b10ab729a01bd32032e3973bac22be3dccae01bf6ae7fde969` | [googlefonts/zhimangxing](https://github.com/googlefonts/zhimangxing)（取自 [google/fonts](https://github.com/google/fonts) `ofl/zhimangxing`）v2.001 | [OFL](LICENSES/ZhiMangXing-OFL.txt) |
 
 下載網址：`https://github.com/Jasminmin/typesticker-fonts/releases/download/<Release>/<檔案>`。清松手寫體的儲存庫只在 README 聲明採 SIL OFL，沒有獨立授權檔；`LICENSES/JasonHandwriting-OFL.txt` 以字型內的版權聲明加上標準 OFL 1.1 全文組成。`PopGothic-OFL.txt` 為原授權檔加上字型內的版權聲明；莫大毛筆、何某手寫體與獅尾牙膏圓體的授權檔取自字型內的授權文字。
 
